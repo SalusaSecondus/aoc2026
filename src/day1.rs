@@ -17,15 +17,23 @@ fn input_generator(input: &str) -> Result<Input> {
 #[aoc(day1, part1)]
 fn part1(input: &Input) -> Result<Output> {
     let counts = input.iter().counts();
-    
-    Ok(counts.iter().k_largest_by(3, |a, b| a.1.cmp(b.1)).map(|v| **v.0).product())
+
+    Ok(counts
+        .iter()
+        .k_largest_by(3, |a, b| a.1.cmp(b.1))
+        .map(|v| **v.0)
+        .product())
 }
 
 #[aoc(day1, part2)]
 fn part2(input: &Input) -> Result<Output> {
     let counts = input.iter().counts();
-    
-    Ok(counts.iter().k_smallest_by(3, |a, b| a.1.cmp(b.1)).map(|v| **v.0).product())
+
+    Ok(counts
+        .iter()
+        .k_smallest_by(3, |a, b| a.1.cmp(b.1))
+        .map(|v| **v.0)
+        .product())
 }
 
 #[cfg(test)]
