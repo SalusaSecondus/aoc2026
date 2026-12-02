@@ -1,0 +1,19 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+salusa_aoc = {path = "../salusa_aoc" }
+anyhow = "1"
+aoc-runner = "0.3.0"
+aoc-runner-derive = "0.3.0"
+regex = "1.5.4"
+lazy_static = "1.4.0"
+itertools = "0.15"
+num-integer = "0.1"
+colored =  "2.0.0"
+once_cell = "1.16"
+strum = { version = "0.24", features = ["derive" ]}
+advent-of-code-ocr = "0.1.1"
+nom = {version = "7.1", features = [ "alloc" ]}
